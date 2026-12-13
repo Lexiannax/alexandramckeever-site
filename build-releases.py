@@ -4,7 +4,7 @@ import json, html, datetime, re
 
 SHOW_FIRST = 12          # how many show before "Show all"
 rel = json.load(open('releases.json', encoding='utf-8'))
-rel.sort(key=lambda r: r['date'], reverse=True)
+rel.sort(key=lambda r: (r.get('pinned', False), r['date']), reverse=True)  # "pinned": true in releases.json keeps a release first
 NL = chr(10)
 
 def month(d):
