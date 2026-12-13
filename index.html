@@ -20,27 +20,41 @@
   <a class="sr" href="#main">Skip to main content</a>
   <header>
     <nav aria-label="Main">
-      <a href="#music">Music</a>
-      <a href="#releases">Releases</a>
-      <a href="#art">Art</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a class="brand" href="/" aria-label="Alexandra McKeever home">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span>Alexandra McKeever</span>
+      </a>
+      <div class="nav-links">
+        <a href="#music">Music</a>
+        <a href="#releases">Releases</a>
+        <a href="#art">Art</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
     </nav>
   </header>
 
   <main id="main">
     <div class="hero">
       <div class="hero-copy">
-        <p class="eyebrow">Independent musician &amp; artist</p>
-        <h1>Alexandra McKeever</h1>
+        <p class="eyebrow">Independent musician <span aria-hidden="true">&amp;</span> artist</p>
+        <h1>Alexandra <span>McKeever</span></h1>
         <p class="hero-lede">Songs with a story, made for people who listen closely.</p>
         <div class="hero-actions">
           <a class="btn" href="#releases">Explore releases</a>
+          <a class="text-link" href="#music">Listen now <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
-      <a class="hero-art" href="https://distrokid.com/hyperfollow/alexandramckeever/track-5-seventy-boats" aria-label="Listen to Track 5: Seventy Boats">
-        <img src="images/track-5-seventy-boats.jpg" alt="Cover art for Track 5: Seventy Boats" width="600" height="600" />
-      </a>
+      <figure class="hero-art">
+        <a class="cover-link" href="https://distrokid.com/hyperfollow/alexandramckeever/track-5-seventy-boats" aria-label="Listen to Track 5: Seventy Boats">
+          <img src="images/track-5-seventy-boats.jpg" alt="Cover art for Track 5: Seventy Boats" width="600" height="600" fetchpriority="high" />
+        </a>
+        <figcaption>
+          <span class="caption-label">Latest release</span>
+          <strong>Track 5: Seventy Boats</strong>
+          <span class="caption-date">November 2026</span>
+        </figcaption>
+      </figure>
     </div>
 
     <div class="wrap">
