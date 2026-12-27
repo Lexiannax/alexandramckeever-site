@@ -1,0 +1,6 @@
+{
+  "_how_to": "Paste your store's web address into store_url (Bandcamp, Shopify, Printful, Etsy, Spring and so on), then run python build-releases.py. Leave it empty to show 'opening soon'. Items are optional: each needs a name, a price, an image in images/ and a link.",
+  "store_url": "",
+  "store_name": "",
+  "items": []
+}
