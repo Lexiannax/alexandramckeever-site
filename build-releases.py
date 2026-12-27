@@ -3,7 +3,7 @@
 import json, html, datetime, re
 
 SHOW_FIRST = 12
-CSS_V = 4             # bump when style.css changes so browsers fetch the new one          # how many show before "Show all"
+CSS_V = 5             # bump when style.css changes so browsers fetch the new one          # how many show before "Show all"
 rel = json.load(open('releases.json', encoding='utf-8'))
 rel = [r for r in rel if not r.get('hidden')]   # "hidden": true in releases.json takes a song off the site (it stays in stores)
 rel.sort(key=lambda r: (r.get('pinned', False), r['date']), reverse=True)  # "pinned": true keeps a release first
@@ -173,8 +173,30 @@ for d in os.listdir('songs'):
         os.remove(os.path.join('songs', d, 'index.html')); os.rmdir(os.path.join('songs', d))
 print('song pages written:', len(by_date), '| with story or lyrics:', sum(1 for r in rel if any(read_content(r['slug']))))
 
+
+# ---------- Shop section (from shop.json) ----------
+shop = json.load(open('shop.json', encoding='utf-8')) if os.path.exists('shop.json') else {}
+surl = (shop.get('store_url') or '').strip()
+sname = html.escape(shop.get('store_name') or 'my store')
+items = shop.get('items') or []
+if surl:
+    cards_s = NL.join(f"""          <li><a href="{html.escape(it['link'])}"><img src="images/{html.escape(it['image'])}" alt="{html.escape(it['name'])}" width="600" height="600" loading="lazy" /></a><h3>{html.escape(it['name'])}</h3><p class="meta">{html.escape(str(it.get('price','')))}</p></li>""" for it in items)
+    inner = (f'<ul class="releases">{NL}{cards_s}{NL}        </ul>{NL}' if items else '') + f'        <a class="btn" href="{html.escape(surl)}">Visit {sname}</a>'
+    lede = 'Shirts, prints and more with the cover art. Orders and payment are handled by the store.'
+else:
+    inner = '        <div class="art-empty">The shop is opening soon: shirts, posters and prints with the cover art.</div>'
+    lede = 'Wear the music and support the artist.'
+shop_block = f"""<!-- shop:start -->
+      <section id="shop" aria-labelledby="shop-h">
+        <h2 id="shop-h">Shop</h2>
+        <p class="lede">{lede}</p>
+{inner}
+      </section>
+      <!-- shop:end -->"""
 s = open('index.html', encoding='utf-8', newline='').read()
 assert '<!-- releases:start -->' in s
 s = re.sub(r'<!-- releases:start -->.*?<!-- releases:end -->', lambda m: block, s, flags=re.S)
+if '<!-- shop:start -->' in s:
+    s = re.sub(r'<!-- shop:start -->.*?<!-- shop:end -->', lambda m: shop_block, s, flags=re.S)
 open('index.html', 'w', encoding='utf-8', newline='').write(s)
 print('index.html updated with', n, 'releases;', max(0, n - SHOW_FIRST), 'hidden until "Show all"')

@@ -225,3 +225,8 @@ footer { padding: 1.8rem 1rem; border-top: 1px solid var(--line); color: var(--m
 .pn:hover { border-color: var(--gold); }
 @media (max-width: 48rem) { .song-hero { grid-template-columns: 1fr; } .song-cover { width: min(75%, 18rem); } }
 @media (prefers-reduced-motion: reduce) { .mosaic { animation: none; } .releases li:hover { transform: none; } }
+.btn.spotify { background: #1db954; border-color: #1db954; color: #0b0f0c; margin-top: 0; }
+.btn.spotify:hover { background: #3be477; border-color: #3be477; }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--gold); }
+.btn.ghost:hover { background: var(--gold); color: #111722; }
+.spotify-follow { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin: 0 0 1.2rem; color: var(--muted); font-size: .92rem; }

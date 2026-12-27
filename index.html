@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Lora:wght@400;700&display=swap" />
-  <link rel="stylesheet" href="/style.css?v=4" />
+  <link rel="stylesheet" href="/style.css?v=5" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3227592099558305" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -28,6 +28,7 @@
         <a href="#music">Music</a>
         <a href="#featured">Featured</a>
         <a href="#releases">Releases</a>
+        <a href="#shop">Shop</a>
         <a href="#art">Art</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
@@ -48,6 +49,7 @@
         </ul>
         <div class="hero-actions">
           <a class="btn" href="#featured">Hear the featured song</a>
+          <a class="btn ghost" href="https://open.spotify.com/artist/3xVHaMbVGdg5zNHQ8utYxv">Follow on Spotify</a>
           <a class="text-link" href="#help">Help in 30 seconds <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
@@ -95,6 +97,10 @@
         <p class="lede">Listen right here, or find the songs on your favorite service.</p>
         <div class="player">
           <iframe title="Alexandra McKeever on Spotify" src="https://open.spotify.com/embed/artist/3xVHaMbVGdg5zNHQ8utYxv" height="352" allow="encrypted-media; clipboard-write; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        <div class="spotify-follow">
+          <a class="btn spotify" href="https://open.spotify.com/artist/3xVHaMbVGdg5zNHQ8utYxv">Follow on Spotify</a>
+          <span>Following means new songs show up in your Release Radar.</span>
         </div>
         <div class="listen">
           <a class="btn" href="https://open.spotify.com/artist/3xVHaMbVGdg5zNHQ8utYxv">Spotify</a>
@@ -710,6 +716,14 @@ q.addEventListener("input",f);
 so.addEventListener("change",function(){var a=[].slice.call(l.children);a.sort(function(x,y){return so.value==="az"?x.dataset.t.localeCompare(y.dataset.t):so.value==="old"?x.dataset.d.localeCompare(y.dataset.d):y.dataset.d.localeCompare(x.dataset.d);});a.forEach(function(li,i){li.classList.toggle("more",i>=12);l.appendChild(li);});});})();</script>
       </section>
       <!-- releases:end -->
+
+      <!-- shop:start -->
+      <section id="shop" aria-labelledby="shop-h">
+        <h2 id="shop-h">Shop</h2>
+        <p class="lede">Wear the music and support the artist.</p>
+        <div class="art-empty">The shop is opening soon: shirts, posters and prints with the cover art.</div>
+      </section>
+      <!-- shop:end -->
 
       <section id="art" aria-labelledby="art-h">
         <h2 id="art-h">Art</h2>
