@@ -85,6 +85,8 @@ section { padding: clamp(3.75rem, 8vw, 7rem) var(--gutter); scroll-margin-top: 0
 .listen-in { display: grid; gap: 2rem; }
 .player iframe { display: block; width: 100%; border: 0; border-radius: 12px; background: #1f1f1f; }
 .services { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.75rem; }
+.buy { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1rem; margin: 1.5rem 0 0; }
+.buy span { flex: 1 1 14rem; color: var(--muted); }
 .note { max-width: 42rem; margin: 1rem 0 0; color: var(--muted); font-size: .9rem; }
 
 /* The Ledger: ruled like the account book on its cover */
