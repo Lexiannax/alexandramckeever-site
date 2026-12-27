@@ -25,10 +25,10 @@ for r in rel:
 
 # Latest release
 t = html.escape(newest['title'])
-latest = f'''<figure class="latest">
+latest = f'''<figure class="latest" id="latest" aria-live="polite">
           <a href="{link(newest)}">
-            <img src="images/{newest['slug']}.jpg" alt="Cover art for {t}" width="600" height="600" fetchpriority="high" />
-            <figcaption>Latest release, {month(newest['date'])}<br /><strong>{t}</strong></figcaption>
+            <span class="frame"><img src="images/{newest['slug']}.jpg" alt="Cover art for {t}" width="600" height="600" fetchpriority="high" /></span>
+            <figcaption><span class="when">Latest release, {month(newest['date'])}</span><br /><strong>{t}</strong></figcaption>
           </a>
         </figure>'''
 
@@ -40,6 +40,17 @@ for r in rel:
 tracks.sort(key=lambda x: x[0])
 rows = NL.join(f'''            <li><a href="{link(r)}"><span class="n">{k}</span><img src="images/thumb/{r['slug']}.webp" alt="" width="400" height="400" loading="lazy" /><span class="t">{html.escape(name)}</span><span class="d">{month(r['date'])}</span></a></li>''' for k, name, r in tracks)
 
+# Drifting wall of covers under the hero (decorative; the same songs are listed in full further down)
+WALL = [w for w in '''the-mask-slips sazan hope gulf-of-glass out-of-the-cave the-glimpse cheaper-diesel dancing-on-air fables-outlive-foxes night-boat freedom-is-a-rhythm the-hills-above-lough-mask raccoon-boot-camp coin-flip-queen
+love-me-in-daylightfire-in-snow ask-me-first light-up-the-darkness the-horse-knows wild-things-happen fair-erin the-empathy-economy tick-tick-boom-robots-in-the-room we-carry-on-daniel-boone house-of-glass found-the-key every-voice-in-the-line the-sixth burn-rate'''.split() if any(r['slug'] == w for r in rel)]
+def wall_row(slugs):
+    return '<div class="row">' + ''.join(f'<a href="https://distrokid.com/hyperfollow/alexandramckeever/{w}" tabindex="-1"><img src="images/thumb/{w}.webp" alt="" width="400" height="400" decoding="async" /></a>' for w in slugs * 2) + '</div>'
+half = len(WALL) // 2
+wall = f'''<div class="wall" id="wall"><div aria-hidden="true">
+      {wall_row(WALL[:half])}
+      {wall_row(WALL[half:])}
+    </div><button type="button" class="btn wall-btn" id="wall-btn" hidden>Pause</button></div>'''
+
 # All songs
 cards = []
 for i, r in enumerate(rel):
@@ -49,6 +60,7 @@ for i, r in enumerate(rel):
 blocks = {
     'latest': latest,
     'count': f'Browse all {n} songs',
+    'wall': wall,
     'tracks': f'''<ol class="tracks">
 {rows}
           </ol>''',
