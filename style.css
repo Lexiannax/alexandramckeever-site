@@ -59,6 +59,7 @@ nav {
 .nav-links a:hover, .nav-links a:focus-visible { color: var(--accent); }
 
 .hero {
+  overflow: hidden;
   max-width: 76rem;
   min-height: min(45rem, calc(100vh - 4.5rem));
   margin: auto;
@@ -161,3 +162,37 @@ footer { padding: 1.8rem 1rem; border-top: 1px solid var(--line); color: var(--m
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+/* 2026-12 redesign additions */
+.stats { display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin: 1.6rem 0 0; padding: 0; list-style: none; color: var(--muted); font: .85rem/1.4 Arial, sans-serif; }
+.stats b { display: block; color: var(--accent); font: 600 2.1rem/1 "Cormorant Garamond", Georgia, serif; }
+.mosaic { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem; transform: rotate(-4deg); }
+.mosaic img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.mosaic img:nth-child(4n+2), .mosaic img:nth-child(4n+4) { transform: translateY(1.4rem); }
+.mosaic img:first-child { outline: 2px solid var(--gold); outline-offset: 2px; }
+.featured { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
+.featured img { display: block; width: 100%; height: auto; }
+.help { margin: 0 0 1rem; padding: 3rem clamp(1.25rem, 4vw, 3rem); border: 1px solid var(--gold); border-radius: 6px; background: linear-gradient(145deg, rgba(197,165,106,.10), rgba(197,165,106,.02)); }
+.steps { margin: 0 0 1.2rem; padding-left: 1.4rem; }
+.steps li { margin: 0 0 .9rem; padding-left: .3rem; }
+.steps b { color: var(--accent); }
+.series { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: .9rem; margin: 0; padding: 0; list-style: none; }
+.series a { display: block; position: relative; text-decoration: none; }
+.series img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--line); }
+.series .art { display: block; position: relative; }
+.series .tn { position: absolute; bottom: .4rem; right: .4rem; width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: 50%; background: var(--gold); color: #111722; font: 700 .9rem/1 Arial, sans-serif; }
+.series .tt { display: block; margin-top: .5rem; font: 600 1.15rem/1.15 "Cormorant Garamond", Georgia, serif; }
+.find { display: flex; flex-wrap: wrap; gap: .7rem; }
+.find input, .find select { min-height: 2.9rem; padding: .5rem .8rem; border: 1px solid var(--line); border-radius: 3px; background: var(--wash); color: var(--ink); font: 1rem Arial, sans-serif; }
+.find input { flex: 1 1 14rem; }
+.find input:focus-visible, .find select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.sr-label { position: absolute; left: -9999px; }
+.releases.searching .more { display: block; }
+.releases li[hidden] { display: none !important; }
+.none { color: var(--muted); text-align: center; }
+@media (max-width: 48rem) {
+  .mosaic { width: min(100%, 26rem); margin: 0 auto 1.5rem; }
+  .featured { grid-template-columns: 1fr; }
+  .featured .cover-link { width: min(80%, 20rem); }
+}
+@media (prefers-reduced-motion: reduce) { .mosaic { transform: none; } .mosaic img { transform: none !important; } }

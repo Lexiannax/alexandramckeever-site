@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Lora:wght@400;700&display=swap" />
-  <link rel="stylesheet" href="/style.css?v=2" />
+  <link rel="stylesheet" href="/style.css?v=3" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3227592099558305" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -26,6 +26,7 @@
       </a>
       <div class="nav-links">
         <a href="#music">Music</a>
+        <a href="#featured">Featured</a>
         <a href="#releases">Releases</a>
         <a href="#art">Art</a>
         <a href="#about">About</a>
@@ -40,24 +41,55 @@
         <p class="eyebrow">Independent musician <span aria-hidden="true">&amp;</span> artist</p>
         <h1>Alexandra <span>McKeever</span></h1>
         <p class="hero-lede">Songs with a story, made for people who listen closely.</p>
+        <ul class="stats" aria-label="At a glance">
+          <li><b>95</b> singles</li>
+          <li><b>7</b>-track series</li>
+          <li><b>2026</b> debut year</li>
+        </ul>
         <div class="hero-actions">
-          <a class="btn" href="#releases">Explore releases</a>
-          <a class="text-link" href="#music">Listen now <span aria-hidden="true">&rarr;</span></a>
+          <a class="btn" href="#featured">Hear the featured song</a>
+          <a class="text-link" href="#help">Help in 30 seconds <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
-      <figure class="hero-art">
-        <a class="cover-link" href="https://distrokid.com/hyperfollow/alexandramckeever/track-5-seventy-boats" aria-label="Listen to Track 5: Seventy Boats">
-          <img src="images/track-5-seventy-boats.jpg" alt="Cover art for Track 5: Seventy Boats" width="600" height="600" fetchpriority="high" />
-        </a>
-        <figcaption>
-          <span class="caption-label">Latest release</span>
-          <strong>Track 5: Seventy Boats</strong>
-          <span class="caption-date">November 2026</span>
-        </figcaption>
-      </figure>
+      <div class="mosaic" aria-hidden="true">
+          <img src="images/the-mask-slips.jpg" alt="" width="600" height="600" fetchpriority="high" />
+          <img src="images/house-of-glass.jpg" alt="" width="600" height="600" fetchpriority="high" />
+          <img src="images/the-empathy-economy.jpg" alt="" width="600" height="600" fetchpriority="high" />
+          <img src="images/light-across-the-ages.jpg" alt="" width="600" height="600" fetchpriority="high" />
+          <img src="images/sazan.jpg" alt="" width="600" height="600" loading="lazy" />
+          <img src="images/hope.jpg" alt="" width="600" height="600" loading="lazy" />
+          <img src="images/gulf-of-glass.jpg" alt="" width="600" height="600" loading="lazy" />
+          <img src="images/night-boat.jpg" alt="" width="600" height="600" loading="lazy" />
+          <img src="images/snow-on-the-birches.jpg" alt="" width="600" height="600" loading="lazy" />
+          <img src="images/the-hills-above-lough-mask.jpg" alt="" width="600" height="600" loading="lazy" />
+          <img src="images/fair-erin.jpg" alt="" width="600" height="600" loading="lazy" />
+          <img src="images/oil.jpg" alt="" width="600" height="600" loading="lazy" />
+      </div>
     </div>
 
     <div class="wrap">
+      <section id="featured" class="featured" aria-labelledby="feat-h">
+        <a class="cover-link" href="https://distrokid.com/hyperfollow/alexandramckeever/the-mask-slips">
+          <img src="images/the-mask-slips.jpg" alt="Cover art for The Mask Slips by Alexandra McKeever" width="600" height="600" loading="lazy" />
+        </a>
+        <div>
+          <p class="eyebrow">Featured single</p>
+          <h2 id="feat-h">The Mask Slips</h2>
+          <p class="lede">Start here if you are new. One click opens a page with every place to listen.</p>
+          <a class="btn" href="https://distrokid.com/hyperfollow/alexandramckeever/the-mask-slips">Listen to The Mask Slips</a>
+        </div>
+      </section>
+
+      <section id="help" class="help" aria-labelledby="help-h">
+        <h2 id="help-h">Help a new artist in 30 seconds</h2>
+        <p class="lede">Streaming apps suggest music they think people already like. Two small actions tell them a song is worth sharing.</p>
+        <ol class="steps">
+          <li><b>Search my name.</b> Open Spotify, Apple Music, Amazon Music or YouTube Music and type <em>Alexandra McKeever</em> in the search box.</li>
+          <li><b>Save a song you like.</b> Tap the heart or plus to add it to your library or a playlist. Following the artist page helps too.</li>
+        </ol>
+        <p>That's it. Thank you to everyone who listens, saves and shares.</p>
+      </section>
+
       <section id="music" aria-labelledby="music-h">
         <h2 id="music-h">Music</h2>
         <p class="lede">Listen right here, or find the songs on your favorite service.</p>
@@ -74,575 +106,594 @@
       </section>
 
       <!-- releases:start -->
+      <section id="series" aria-labelledby="series-h">
+        <h2 id="series-h">The 7-track series</h2>
+        <p class="lede">7 songs that came out one at a time from October to November 2026. Here they are in track order.</p>
+        <ol class="series">
+          <li><a href="https://distrokid.com/hyperfollow/alexandramckeever/track-1-the-ledger"><span class="art"><img src="images/track-1-the-ledger.jpg" alt="" width="600" height="600" loading="lazy" /><span class="tn">1</span></span><span class="tt">The Ledger</span></a></li>
+          <li><a href="https://distrokid.com/hyperfollow/alexandramckeever/track-2-nine-hundred-pages"><span class="art"><img src="images/track-2-nine-hundred-pages.jpg" alt="" width="600" height="600" loading="lazy" /><span class="tn">2</span></span><span class="tt">Nine Hundred Pages</span></a></li>
+          <li><a href="https://distrokid.com/hyperfollow/alexandramckeever/track-3-horse-at-the-mountain"><span class="art"><img src="images/track-3-horse-at-the-mountain.jpg" alt="" width="600" height="600" loading="lazy" /><span class="tn">3</span></span><span class="tt">Horse at the Mountain</span></a></li>
+          <li><a href="https://distrokid.com/hyperfollow/alexandramckeever/track-4-sixty-eight-thousand"><span class="art"><img src="images/track-4-sixty-eight-thousand.jpg" alt="" width="600" height="600" loading="lazy" /><span class="tn">4</span></span><span class="tt">Sixty-Eight-Thousand</span></a></li>
+          <li><a href="https://distrokid.com/hyperfollow/alexandramckeever/track-5-seventy-boats"><span class="art"><img src="images/track-5-seventy-boats.jpg" alt="" width="600" height="600" loading="lazy" /><span class="tn">5</span></span><span class="tt">Seventy Boats</span></a></li>
+          <li><a href="https://distrokid.com/hyperfollow/alexandramckeever/track-6-what-stood-here"><span class="art"><img src="images/track-6-what-stood-here.jpg" alt="" width="600" height="600" loading="lazy" /><span class="tn">6</span></span><span class="tt">What Stood Here</span></a></li>
+          <li><a href="https://distrokid.com/hyperfollow/alexandramckeever/track-7-paid-on-the-record"><span class="art"><img src="images/track-7-paid-on-the-record.jpg" alt="" width="600" height="600" loading="lazy" /><span class="tn">7</span></span><span class="tt">Paid on the Record</span></a></li>
+        </ol>
+      </section>
       <section id="releases" aria-labelledby="rel-h">
-        <h2 id="rel-h">Releases</h2>
-        <p class="lede">Pick your favorite service. Each button opens a page with every place to listen.</p>
+        <h2 id="rel-h">All releases</h2>
+        <p class="lede">95 singles. Search by title, or sort them your way. Each Listen button opens a page with every place to stream.</p>
+        <div class="find">
+          <label for="q" class="sr-label">Search songs</label>
+          <input id="q" type="search" placeholder="Search songs" autocomplete="off" />
+          <label for="sort" class="sr-label">Sort</label>
+          <select id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">A to Z</option></select>
+        </div>
         <ul class="releases collapsed" id="releases-list">
-          <li>
+          <li data-t="the mask slips" data-d="2026-10-23">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-mask-slips"><img src="images/the-mask-slips.jpg" alt="Cover art for The Mask Slips by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>The Mask Slips</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-mask-slips">Listen</a>
           </li>
-          <li>
+          <li data-t="track 5: seventy boats" data-d="2026-11-02">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/track-5-seventy-boats"><img src="images/track-5-seventy-boats.jpg" alt="Cover art for Track 5: Seventy Boats by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Track 5: Seventy Boats</h3>
             <p class="meta">Single &middot; November 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/track-5-seventy-boats">Listen</a>
           </li>
-          <li>
+          <li data-t="track 6: what stood here" data-d="2026-10-31">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/track-6-what-stood-here"><img src="images/track-6-what-stood-here.jpg" alt="Cover art for Track 6: What Stood Here by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Track 6: What Stood Here</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/track-6-what-stood-here">Listen</a>
           </li>
-          <li>
+          <li data-t="track 4: sixty-eight-thousand" data-d="2026-10-31">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/track-4-sixty-eight-thousand"><img src="images/track-4-sixty-eight-thousand.jpg" alt="Cover art for Track 4: Sixty-Eight-Thousand by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Track 4: Sixty-Eight-Thousand</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/track-4-sixty-eight-thousand">Listen</a>
           </li>
-          <li>
+          <li data-t="house of glass" data-d="2026-10-30">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/house-of-glass"><img src="images/house-of-glass.jpg" alt="Cover art for House of Glass by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>House of Glass</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/house-of-glass">Listen</a>
           </li>
-          <li>
+          <li data-t="the empathy economy" data-d="2026-10-28">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-empathy-economy"><img src="images/the-empathy-economy.jpg" alt="Cover art for The Empathy Economy by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>The Empathy Economy</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-empathy-economy">Listen</a>
           </li>
-          <li>
+          <li data-t="track 7: paid on the record" data-d="2026-10-27">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/track-7-paid-on-the-record"><img src="images/track-7-paid-on-the-record.jpg" alt="Cover art for Track 7: Paid on the Record by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Track 7: Paid on the Record</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/track-7-paid-on-the-record">Listen</a>
           </li>
-          <li>
+          <li data-t="track 3: horse at the mountain" data-d="2026-10-27">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/track-3-horse-at-the-mountain"><img src="images/track-3-horse-at-the-mountain.jpg" alt="Cover art for Track 3: Horse at the Mountain by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Track 3: Horse at the Mountain</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/track-3-horse-at-the-mountain">Listen</a>
           </li>
-          <li>
+          <li data-t="light across the ages" data-d="2026-10-24">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/light-across-the-ages"><img src="images/light-across-the-ages.jpg" alt="Cover art for Light Across The Ages by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Light Across The Ages</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/light-across-the-ages">Listen</a>
           </li>
-          <li>
+          <li data-t="sazan" data-d="2026-10-24">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/sazan"><img src="images/sazan.jpg" alt="Cover art for Sazan by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Sazan</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/sazan">Listen</a>
           </li>
-          <li>
+          <li data-t="click smart, click kind" data-d="2026-10-24">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/click-smart-click-kind"><img src="images/click-smart-click-kind.jpg" alt="Cover art for Click Smart, Click Kind by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Click Smart, Click Kind</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/click-smart-click-kind">Listen</a>
           </li>
-          <li>
+          <li data-t="hope" data-d="2026-10-23">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/hope"><img src="images/hope.jpg" alt="Cover art for HOPE by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>HOPE</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/hope">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="saddle up (slow)" data-d="2026-10-23">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/saddle-up-slow"><img src="images/saddle-up-slow.jpg" alt="Cover art for Saddle Up (Slow) by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Saddle Up (Slow)</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/saddle-up-slow">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="times have changed" data-d="2026-10-23">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/times-have-changed"><img src="images/times-have-changed.jpg" alt="Cover art for Times Have Changed by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Times Have Changed</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/times-have-changed">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="same old song" data-d="2026-10-22">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/same-old-song"><img src="images/same-old-song.jpg" alt="Cover art for SAME OLD SONG by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>SAME OLD SONG</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/same-old-song">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="the glimpse" data-d="2026-10-22">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-glimpse"><img src="images/the-glimpse.jpg" alt="Cover art for The Glimpse by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>The Glimpse</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-glimpse">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="let peace come to ukraine" data-d="2026-10-22">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/let-peace-come-to-ukraine"><img src="images/let-peace-come-to-ukraine.jpg" alt="Cover art for Let Peace Come To Ukraine by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Let Peace Come To Ukraine</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/let-peace-come-to-ukraine">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="gulf of glass" data-d="2026-10-22">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/gulf-of-glass"><img src="images/gulf-of-glass.jpg" alt="Cover art for GULF OF GLASS by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>GULF OF GLASS</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/gulf-of-glass">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="not for sale lone star" data-d="2026-10-21">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/not-for-sale-lone-star"><img src="images/not-for-sale-lone-star.jpg" alt="Cover art for Not For Sale Lone Star by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Not For Sale Lone Star</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/not-for-sale-lone-star">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="pull the plug" data-d="2026-10-21">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/pull-the-plug"><img src="images/pull-the-plug.jpg" alt="Cover art for PULL THE PLUG by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>PULL THE PLUG</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/pull-the-plug">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="bloopers in the barnyard" data-d="2026-10-21">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/bloopers-in-the-barnyard"><img src="images/bloopers-in-the-barnyard.jpg" alt="Cover art for Bloopers in the Barnyard by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Bloopers in the Barnyard</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/bloopers-in-the-barnyard">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="loyalty is a resume" data-d="2026-10-20">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/loyalty-is-a-resume"><img src="images/loyalty-is-a-resume.jpg" alt="Cover art for Loyalty is a Resume by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Loyalty is a Resume</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/loyalty-is-a-resume">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="welcome to the reality show" data-d="2026-10-20">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/welcome-to-the-reality-show"><img src="images/welcome-to-the-reality-show.jpg" alt="Cover art for Welcome to the Reality Show by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Welcome to the Reality Show</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/welcome-to-the-reality-show">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="keep the door" data-d="2026-10-20">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/keep-the-door"><img src="images/keep-the-door.jpg" alt="Cover art for Keep The Door by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Keep The Door</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/keep-the-door">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="the playbook written in frost" data-d="2026-10-20">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-playbook-written-in-frost"><img src="images/the-playbook-written-in-frost.jpg" alt="Cover art for The Playbook written in Frost by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>The Playbook written in Frost</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-playbook-written-in-frost">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="we carry on, daniel boone" data-d="2026-10-20">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/we-carry-on-daniel-boone"><img src="images/we-carry-on-daniel-boone.jpg" alt="Cover art for We Carry On, Daniel Boone by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>We Carry On, Daniel Boone</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/we-carry-on-daniel-boone">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="same old water" data-d="2026-10-19">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/same-old-water"><img src="images/same-old-water.jpg" alt="Cover art for SAME OLD WATER by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>SAME OLD WATER</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/same-old-water">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="track 2: nine hundred pages" data-d="2026-10-19">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/track-2-nine-hundred-pages"><img src="images/track-2-nine-hundred-pages.jpg" alt="Cover art for Track 2: Nine Hundred Pages by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Track 2: Nine Hundred Pages</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/track-2-nine-hundred-pages">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="front page for sale" data-d="2026-10-18">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/front-page-for-sale"><img src="images/front-page-for-sale.jpg" alt="Cover art for Front Page for Sale by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Front Page for Sale</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/front-page-for-sale">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="light up the darkness" data-d="2026-10-18">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/light-up-the-darkness"><img src="images/light-up-the-darkness.jpg" alt="Cover art for LIGHT UP THE DARKNESS by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>LIGHT UP THE DARKNESS</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/light-up-the-darkness">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="oil" data-d="2026-10-17">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/oil"><img src="images/oil.jpg" alt="Cover art for Oil by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Oil</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/oil">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="out of the cave" data-d="2026-10-17">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/out-of-the-cave"><img src="images/out-of-the-cave.jpg" alt="Cover art for OUT OF THE CAVE by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>OUT OF THE CAVE</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/out-of-the-cave">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="not anymore" data-d="2026-10-17">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/not-anymore"><img src="images/not-anymore.jpg" alt="Cover art for NOT ANYMORE by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>NOT ANYMORE</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/not-anymore">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="freedom is a rhythm" data-d="2026-10-17">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/freedom-is-a-rhythm"><img src="images/freedom-is-a-rhythm.jpg" alt="Cover art for Freedom is a Rhythm by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Freedom is a Rhythm</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/freedom-is-a-rhythm">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="warrant season" data-d="2026-10-17">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/warrant-season"><img src="images/warrant-season.jpg" alt="Cover art for Warrant Season by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Warrant Season</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/warrant-season">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="eddy and jones" data-d="2026-10-17">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/eddy-and-jones"><img src="images/eddy-and-jones.jpg" alt="Cover art for EDDY AND JONES by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>EDDY AND JONES</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/eddy-and-jones">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="out in the open barn" data-d="2026-10-17">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/out-in-the-open-barn"><img src="images/out-in-the-open-barn.jpg" alt="Cover art for Out in the Open Barn by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Out in the Open Barn</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/out-in-the-open-barn">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="falling down on the way up" data-d="2026-10-17">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/falling-down-on-the-way-up"><img src="images/falling-down-on-the-way-up.jpg" alt="Cover art for Falling Down on the Way Up by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Falling Down on the Way Up</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/falling-down-on-the-way-up">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="night boat" data-d="2026-10-17">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/night-boat"><img src="images/night-boat.jpg" alt="Cover art for NIGHT BOAT by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>NIGHT BOAT</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/night-boat">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="the public record" data-d="2026-10-15">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-public-record"><img src="images/the-public-record.jpg" alt="Cover art for The Public Record by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>The Public Record</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-public-record">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="every voice in the line" data-d="2026-10-15">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/every-voice-in-the-line"><img src="images/every-voice-in-the-line.jpg" alt="Cover art for Every Voice In The Line by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Every Voice In The Line</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/every-voice-in-the-line">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="stand tall, small nations" data-d="2026-10-14">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/stand-tall-small-nations"><img src="images/stand-tall-small-nations.jpg" alt="Cover art for Stand Tall, Small Nations by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Stand Tall, Small Nations</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/stand-tall-small-nations">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="the sun on white stone" data-d="2026-10-14">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-sun-on-white-stone"><img src="images/the-sun-on-white-stone.jpg" alt="Cover art for The Sun on White Stone by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>The Sun on White Stone</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-sun-on-white-stone">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="hard roads ahead" data-d="2026-10-14">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/hard-roads-ahead"><img src="images/hard-roads-ahead.jpg" alt="Cover art for HARD ROADS AHEAD by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>HARD ROADS AHEAD</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/hard-roads-ahead">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="cheaper diesel" data-d="2026-10-13">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/cheaper-diesel"><img src="images/cheaper-diesel.jpg" alt="Cover art for Cheaper Diesel by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Cheaper Diesel</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/cheaper-diesel">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="not any more" data-d="2026-10-13">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/not-any-more"><img src="images/not-any-more.jpg" alt="Cover art for Not Any More by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Not Any More</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/not-any-more">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="take your time" data-d="2026-10-13">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/take-your-time"><img src="images/take-your-time.jpg" alt="Cover art for Take Your Time by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Take Your Time</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/take-your-time">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="raccoon boot camp!" data-d="2026-10-12">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/raccoon-boot-camp"><img src="images/raccoon-boot-camp.jpg" alt="Cover art for Raccoon Boot Camp! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Raccoon Boot Camp!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/raccoon-boot-camp">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="inside 412" data-d="2026-10-12">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/inside-412"><img src="images/inside-412.jpg" alt="Cover art for Inside 412 by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Inside 412</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/inside-412">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="pocket full of odds" data-d="2026-10-10">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/pocket-full-of-odds"><img src="images/pocket-full-of-odds.jpg" alt="Cover art for Pocket Full Of Odds by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Pocket Full Of Odds</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/pocket-full-of-odds">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="fables outlive foxes" data-d="2026-10-10">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/fables-outlive-foxes"><img src="images/fables-outlive-foxes.jpg" alt="Cover art for Fables Outlive Foxes by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Fables Outlive Foxes</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/fables-outlive-foxes">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="dancing on air" data-d="2026-10-09">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/dancing-on-air"><img src="images/dancing-on-air.jpg" alt="Cover art for Dancing on Air by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Dancing on Air</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/dancing-on-air">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="track 1: the ledger" data-d="2026-10-09">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/track-1-the-ledger"><img src="images/track-1-the-ledger.jpg" alt="Cover art for Track 1: The Ledger by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Track 1: The Ledger</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/track-1-the-ledger">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="coin flip queen" data-d="2026-10-09">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/coin-flip-queen"><img src="images/coin-flip-queen.jpg" alt="Cover art for Coin Flip Queen by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Coin Flip Queen</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/coin-flip-queen">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="love me in daylight(fire in snow)" data-d="2026-10-08">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/love-me-in-daylightfire-in-snow"><img src="images/love-me-in-daylightfire-in-snow.jpg" alt="Cover art for LOVE ME IN DAYLIGHT(Fire in Snow) by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>LOVE ME IN DAYLIGHT(Fire in Snow)</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/love-me-in-daylightfire-in-snow">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="borrowed youth" data-d="2026-10-08">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/borrowed-youth"><img src="images/borrowed-youth.jpg" alt="Cover art for BORROWED YOUTH by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>BORROWED YOUTH</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/borrowed-youth">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="the sixth" data-d="2026-10-08">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-sixth"><img src="images/the-sixth.jpg" alt="Cover art for THE SIXTH by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>THE SIXTH</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-sixth">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="fair erin" data-d="2026-10-08">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/fair-erin"><img src="images/fair-erin.jpg" alt="Cover art for Fair Erin by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Fair Erin</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/fair-erin">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="november 2026 (version 2)" data-d="2026-10-08">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/november-2026-version-2"><img src="images/november-2026-version-2.jpg" alt="Cover art for November 2026 (Version 2) by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>November 2026 (Version 2)</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/november-2026-version-2">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="mai entrando" data-d="2026-10-08">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/mai-entrando"><img src="images/mai-entrando.jpg" alt="Cover art for Mai Entrando by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Mai Entrando</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/mai-entrando">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="we see code!" data-d="2026-10-07">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/we-see-code"><img src="images/we-see-code.jpg" alt="Cover art for We See Code! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>We See Code!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/we-see-code">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="hallejujah debt" data-d="2026-10-06">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/hallejujah-debt"><img src="images/hallejujah-debt.jpg" alt="Cover art for Hallejujah Debt by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Hallejujah Debt</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/hallejujah-debt">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="ask me first!" data-d="2026-10-05">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/ask-me-first"><img src="images/ask-me-first.jpg" alt="Cover art for Ask Me First! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Ask Me First!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/ask-me-first">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="the hills above lough mask!" data-d="2026-10-05">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-hills-above-lough-mask"><img src="images/the-hills-above-lough-mask.jpg" alt="Cover art for The Hills Above Lough Mask! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>The Hills Above Lough Mask!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-hills-above-lough-mask">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="take your life in your own two hands!" data-d="2026-10-05">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/take-your-life-in-your-own-two-hands"><img src="images/take-your-life-in-your-own-two-hands.jpg" alt="Cover art for Take Your Life in Your Own Two Hands! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Take Your Life in Your Own Two Hands!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/take-your-life-in-your-own-two-hands">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="got a there here" data-d="2026-10-05">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/got-a-there-here"><img src="images/got-a-there-here.jpg" alt="Cover art for GOT A THERE HERE by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>GOT A THERE HERE</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/got-a-there-here">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="belgravia 1974" data-d="2026-10-05">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/belgravia-1974"><img src="images/belgravia-1974.jpg" alt="Cover art for Belgravia 1974 by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Belgravia 1974</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/belgravia-1974">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="the builder and the barker!" data-d="2026-10-05">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-builder-and-the-barker"><img src="images/the-builder-and-the-barker.jpg" alt="Cover art for The Builder and the Barker! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>The Builder and the Barker!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-builder-and-the-barker">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="tick tick boom (robots in the room)" data-d="2026-10-05">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/tick-tick-boom-robots-in-the-room"><img src="images/tick-tick-boom-robots-in-the-room.jpg" alt="Cover art for Tick Tick Boom (Robots in the Room) by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Tick Tick Boom (Robots in the Room)</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/tick-tick-boom-robots-in-the-room">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="found the key" data-d="2026-10-05">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/found-the-key"><img src="images/found-the-key.jpg" alt="Cover art for Found the Key by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Found the Key</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/found-the-key">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="write the names!" data-d="2026-10-04">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/write-the-names"><img src="images/write-the-names.jpg" alt="Cover art for Write the Names! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Write the Names!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/write-the-names">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="the horse knows!" data-d="2026-10-04">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-horse-knows"><img src="images/the-horse-knows.jpg" alt="Cover art for THE HORSE KNOWS! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>THE HORSE KNOWS!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-horse-knows">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="total transparency!" data-d="2026-10-04">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/total-transparency"><img src="images/total-transparency.jpg" alt="Cover art for Total Transparency! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Total Transparency!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/total-transparency">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="they called it improvement!" data-d="2026-10-04">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/they-called-it-improvement"><img src="images/they-called-it-improvement.jpg" alt="Cover art for They called it Improvement! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>They called it Improvement!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/they-called-it-improvement">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="burn rate!" data-d="2026-10-04">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/burn-rate"><img src="images/burn-rate.jpg" alt="Cover art for Burn Rate! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Burn Rate!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/burn-rate">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="follow the money!" data-d="2026-10-03">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/follow-the-money"><img src="images/follow-the-money.jpg" alt="Cover art for Follow the Money! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Follow the Money!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/follow-the-money">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="quiet, piggy!" data-d="2026-10-02">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/quiet-piggy"><img src="images/quiet-piggy.jpg" alt="Cover art for Quiet, Piggy! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Quiet, Piggy!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/quiet-piggy">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="sell the sight!" data-d="2026-10-02">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/sell-the-sight"><img src="images/sell-the-sight.jpg" alt="Cover art for Sell the Sight! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Sell the Sight!</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/sell-the-sight">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="the eastern line" data-d="2026-10-02">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-eastern-line"><img src="images/the-eastern-line.jpg" alt="Cover art for The Eastern Line by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>The Eastern Line</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-eastern-line">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="golden goose state" data-d="2026-10-01">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/golden-goose-state"><img src="images/golden-goose-state.jpg" alt="Cover art for Golden Goose State by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Golden Goose State</h3>
             <p class="meta">Single &middot; October 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/golden-goose-state">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="i chose my road!" data-d="2026-09-30">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/i-chose-my-road"><img src="images/i-chose-my-road.jpg" alt="Cover art for I Chose My Road! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>I Chose My Road!</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/i-chose-my-road">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="one fire!" data-d="2026-09-30">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/one-fire"><img src="images/one-fire.jpg" alt="Cover art for One Fire! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>One Fire!</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/one-fire">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="let them be!" data-d="2026-09-29">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/let-them-be"><img src="images/let-them-be.jpg" alt="Cover art for Let them be! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Let them be!</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/let-them-be">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="dark nation 2026" data-d="2026-09-28">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/dark-nation-2026"><img src="images/dark-nation-2026.jpg" alt="Cover art for Dark Nation 2026 by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Dark Nation 2026</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/dark-nation-2026">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="we ain&#x27;t broken no more!" data-d="2026-09-28">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/we-aint-broken-no-more"><img src="images/we-aint-broken-no-more.jpg" alt="Cover art for We ain&#x27;t Broken No More! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>We ain&#x27;t Broken No More!</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/we-aint-broken-no-more">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="snow on the birches" data-d="2026-09-28">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/snow-on-the-birches"><img src="images/snow-on-the-birches.jpg" alt="Cover art for Snow on the Birches by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Snow on the Birches</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/snow-on-the-birches">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="wild things happen" data-d="2026-09-28">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/wild-things-happen"><img src="images/wild-things-happen.jpg" alt="Cover art for Wild Things Happen by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Wild Things Happen</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/wild-things-happen">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="here is what the animals think of you?" data-d="2026-09-26">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/here-is-what-the-animals-think-of-you"><img src="images/here-is-what-the-animals-think-of-you.jpg" alt="Cover art for Here is what the animals think of you? by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Here is what the animals think of you?</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/here-is-what-the-animals-think-of-you">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="pay up! part 1!" data-d="2026-09-25">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/pay-up-part-1"><img src="images/pay-up-part-1.jpg" alt="Cover art for Pay Up! Part 1! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Pay Up! Part 1!</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/pay-up-part-1">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="the year they point to!" data-d="2026-09-24">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/the-year-they-point-to"><img src="images/the-year-they-point-to.jpg" alt="Cover art for The Year They Point To! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>The Year They Point To!</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/the-year-they-point-to">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="not for sale!" data-d="2026-09-24">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/not-for-sale"><img src="images/not-for-sale.jpg" alt="Cover art for Not for Sale! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Not for Sale!</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/not-for-sale">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="our town our best!" data-d="2026-09-24">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/our-town-our-best"><img src="images/our-town-our-best.jpg" alt="Cover art for Our Town our Best! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Our Town our Best!</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/our-town-our-best">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="welcome back!" data-d="2026-09-23">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/welcome-back"><img src="images/welcome-back.jpg" alt="Cover art for Welcome Back! by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Welcome Back!</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/welcome-back">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="two hundred and fifty years, columbia (remastered remix)" data-d="2026-09-13">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/two-hundred-and-fifty-years-columbia-remastered-remix"><img src="images/two-hundred-and-fifty-years-columbia-remastered-remix.jpg" alt="Cover art for Two Hundred and Fifty Years, Columbia (Remastered Remix) by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Two Hundred and Fifty Years, Columbia (Remastered Remix)</h3>
             <p class="meta">Single &middot; September 2026</p>
             <a class="btn small" href="https://distrokid.com/hyperfollow/alexandramckeever/two-hundred-and-fifty-years-columbia-remastered-remix">Listen</a>
           </li>
-          <li class="more">
+          <li class="more" data-t="cairo, years later (neon desert pop remix)" data-d="2026-09-11">
             <a href="https://distrokid.com/hyperfollow/alexandramckeever/cairo-years-later-neon-desert-pop-remix"><img src="images/cairo-years-later-neon-desert-pop-remix.jpg" alt="Cover art for Cairo, Years Later (Neon Desert Pop Remix) by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
             <h3>Cairo, Years Later (Neon Desert Pop Remix)</h3>
             <p class="meta">Single &middot; September 2026</p>
@@ -650,8 +701,13 @@
           </li>
         </ul>
         <p class="more-wrap"><button type="button" class="btn" id="show-all" aria-expanded="false" aria-controls="releases-list">Show all 95 releases</button></p>
-        <noscript><style>.releases .more{display:block !important}</style></noscript>
-        <script>(function(){var b=document.getElementById("show-all"),l=document.getElementById("releases-list");if(!b)return;b.addEventListener("click",function(){var c=l.classList.toggle("collapsed");b.textContent=c?"Show all 95 releases":"Show fewer";b.setAttribute("aria-expanded",String(!c));});})();</script>
+        <p class="none" id="none" hidden>No song matches that search.</p>
+        <noscript><style>.releases .more{display:block !important}.find{display:none}</style></noscript>
+        <script>(function(){var b=document.getElementById("show-all"),l=document.getElementById("releases-list"),q=document.getElementById("q"),so=document.getElementById("sort"),no=document.getElementById("none");if(!b)return;
+b.addEventListener("click",function(){var c=l.classList.toggle("collapsed");b.textContent=c?"Show all 95 releases":"Show fewer";b.setAttribute("aria-expanded",String(!c));});
+function f(){var v=q.value.trim().toLowerCase(),k=0;l.classList.toggle("searching",!!v);b.parentNode.hidden=!!v;[].forEach.call(l.children,function(li){var m=!v||li.dataset.t.indexOf(v)>-1;li.hidden=!m;if(m)k++;});no.hidden=k>0;}
+q.addEventListener("input",f);
+so.addEventListener("change",function(){var a=[].slice.call(l.children);a.sort(function(x,y){return so.value==="az"?x.dataset.t.localeCompare(y.dataset.t):so.value==="old"?x.dataset.d.localeCompare(y.dataset.d):y.dataset.d.localeCompare(x.dataset.d);});a.forEach(function(li,i){li.classList.toggle("more",i>=12);l.appendChild(li);});});})();</script>
       </section>
       <!-- releases:end -->
 
