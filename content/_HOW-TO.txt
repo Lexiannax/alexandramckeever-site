@@ -1,0 +1,23 @@
+How to add a song's story and lyrics
+====================================
+
+1. Make a text file in this folder named after the song's slug, for example:
+      the-mask-slips.txt
+   (The slug is in releases.json, or at the end of the song page address.)
+
+2. Write it like this. Either part can be left out.
+
+STORY
+Where the song came from, what it is about, who it is for.
+Blank lines start a new paragraph.
+
+LYRICS
+[Verse 1]
+First line
+Second line
+
+[Chorus]
+...
+
+3. Run:  python build-releases.py
+   That rebuilds the homepage and every song page at /songs/<slug>/.
