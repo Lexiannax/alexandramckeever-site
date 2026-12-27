@@ -12,7 +12,7 @@ NL = chr(10)
 n = len(rel)
 
 def month(d): return datetime.date.fromisoformat(d).strftime('%B %Y')
-def link(r): return 'https://distrokid.com/hyperfollow/alexandramckeever/' + r['slug']
+def link(r): return r.get('url') or 'https://distrokid.com/hyperfollow/alexandramckeever/' + r['slug']  # optional "url" for a song without a DistroKid page
 
 os.makedirs('images/thumb', exist_ok=True)
 for r in rel:
