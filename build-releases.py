@@ -51,11 +51,33 @@ wall = f'''<div class="wall" id="wall"><div aria-hidden="true">
       {wall_row(WALL[half:])}
     </div><button type="button" class="btn wall-btn" id="wall-btn" hidden>Pause</button></div>'''
 
+# Albums: groups on this site only. Each song's "album" in releases.json is one of these keys. The four covers named here make the picture.
+ALBUMS = [
+    ('ledger', 'The Ledger', 'track-1-the-ledger track-3-horse-at-the-mountain track-5-seventy-boats track-6-what-stood-here'),
+    ('ireland', 'Ireland', 'the-hills-above-lough-mask they-called-it-improvement fair-erin light-up-the-darkness'),
+    ('horses', 'Horses and animals', 'hope the-horse-knows the-glided-stable sazan'),
+    ('children', "Children's songs", 'raccoon-boot-camp fables-outlive-foxes pocket-full-of-odds out-in-the-open-barn'),
+    ('hometown', 'Hometown', 'san-jose-town our-town-our-best not-anymore got-a-there-here'),
+    ('power', 'Holding power to account', 'the-mask-slips house-of-glass the-empathy-economy front-page-for-sale'),
+    ('love', 'Love and strength', 'the-voice-of-love dancing-on-air ask-me-first found-the-key'),
+    ('world', 'One world', 'we-are-all-americans-feat-mike-p-mckeever out-of-the-cave night-boat let-peace-come-to-ukraine'),
+    ('modern', 'Modern times', 'we-see-code tick-tick-boom-robots-in-the-room the-next-big-thing wild-things-happen'),
+]
+known = {a[0] for a in ALBUMS}
+for r in rel:
+    if r.get('album') not in known: print('No album yet:', r['title'])
+tiles = []
+for key, name, pics in ALBUMS:
+    count = sum(r.get('album') == key for r in rel)
+    imgs = ''.join(f'<img src="images/thumb/{p}.webp" alt="" width="400" height="400" loading="lazy" />' for p in pics.split())
+    href = '#ledger' if key == 'ledger' else '#releases'
+    tiles.append(f'''          <li><a href="{href}" data-album="{key}"><span class="four">{imgs}</span><span><span class="t">{html.escape(name, quote=False)}</span><span class="d">{count} songs</span></span></a></li>''')
+
 # All songs
 cards = []
 for i, r in enumerate(rel):
     cls = ' class="more"' if i >= SHOW_FIRST else ''
-    cards.append(f'''          <li{cls}><a href="{link(r)}"><img src="images/thumb/{r['slug']}.webp" alt="" width="400" height="400" loading="lazy" /><span class="t">{html.escape(r['title'])}</span><span class="d">{month(r['date'])}</span></a></li>''')
+    cards.append(f'''          <li{cls} data-album="{r.get('album', '')}"><a href="{link(r)}"><img src="images/thumb/{r['slug']}.webp" alt="" width="400" height="400" loading="lazy" /><span class="t">{html.escape(r['title'])}</span><span class="d">{month(r['date'])}</span></a></li>''')
 
 blocks = {
     'latest': latest,
@@ -64,6 +86,9 @@ blocks = {
     'tracks': f'''<ol class="tracks">
 {rows}
           </ol>''',
+    'albums': f'''<ul class="albums">
+{NL.join(tiles)}
+        </ul>''',
     'releases': f'''<ul class="releases" id="releases-list">
 {NL.join(cards)}
         </ul>
