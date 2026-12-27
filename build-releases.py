@@ -1,47 +1,67 @@
-# Rebuilds the "Releases" section of index.html from releases.json (newest first).
+# Rebuilds the song parts of index.html from releases.json: the latest release, The Ledger and all songs.
 # To add a release: put its cover in images/<slug>.jpg (python add-release.py <slug> does this), then run:  python build-releases.py
-import json, html, datetime, re
+# Small copies of the covers are made in images/thumb/ each time, so a replaced cover is picked up too.
+import json, html, datetime, re, os, io
+from PIL import Image
 
-SHOW_FIRST = 12          # how many show before "Show all"
+SHOW_FIRST = 24          # how many show before "Show all"
 rel = json.load(open('releases.json', encoding='utf-8'))
+newest = max(rel, key=lambda r: r['date'])
 rel.sort(key=lambda r: (r.get('pinned', False), r['date']), reverse=True)  # "pinned": true in releases.json keeps a release first
 NL = chr(10)
+n = len(rel)
 
-def month(d):
-    return datetime.date.fromisoformat(d).strftime('%B %Y')
+def month(d): return datetime.date.fromisoformat(d).strftime('%B %Y')
+def link(r): return 'https://distrokid.com/hyperfollow/alexandramckeever/' + r['slug']
 
+os.makedirs('images/thumb', exist_ok=True)
+for r in rel:
+    im = Image.open('images/%s.jpg' % r['slug']).convert('RGB')
+    im.thumbnail((400, 400), Image.LANCZOS)
+    buf = io.BytesIO(); im.save(buf, 'WEBP', quality=78, method=6)
+    path = 'images/thumb/%s.webp' % r['slug']
+    if not os.path.exists(path) or open(path, 'rb').read() != buf.getvalue():
+        open(path, 'wb').write(buf.getvalue())
+
+# Latest release
+t = html.escape(newest['title'])
+latest = f'''<figure class="latest">
+          <a href="{link(newest)}">
+            <img src="images/{newest['slug']}.jpg" alt="Cover art for {t}" width="600" height="600" fetchpriority="high" />
+            <figcaption>Latest release, {month(newest['date'])}<br /><strong>{t}</strong></figcaption>
+          </a>
+        </figure>'''
+
+# The Ledger: every release titled "Track <number>: ...", in track order
+tracks = []
+for r in rel:
+    m = re.match(r'Track (\d+):\s*(.+)', r['title'])
+    if m: tracks.append((int(m.group(1)), m.group(2), r))
+tracks.sort(key=lambda x: x[0])
+rows = NL.join(f'''            <li><a href="{link(r)}"><span class="n">{k}</span><img src="images/thumb/{r['slug']}.webp" alt="" width="400" height="400" loading="lazy" /><span class="t">{html.escape(name)}</span><span class="d">{month(r['date'])}</span></a></li>''' for k, name, r in tracks)
+
+# All songs
 cards = []
 for i, r in enumerate(rel):
-    t = html.escape(r['title'])
     cls = ' class="more"' if i >= SHOW_FIRST else ''
-    url = 'https://distrokid.com/hyperfollow/alexandramckeever/' + r['slug']
-    cards.append(f'''          <li{cls}>
-            <a href="{url}"><img src="images/{r['slug']}.jpg" alt="Cover art for {t} by Alexandra McKeever" width="600" height="600" loading="lazy" /></a>
-            <h3>{t}</h3>
-            <p class="meta">Single &middot; {month(r['date'])}</p>
-            <a class="btn small" href="{url}">Listen</a>
-          </li>''')
+    cards.append(f'''          <li{cls}><a href="{link(r)}"><img src="images/thumb/{r['slug']}.webp" alt="" width="400" height="400" loading="lazy" /><span class="t">{html.escape(r['title'])}</span><span class="d">{month(r['date'])}</span></a></li>''')
 
-n = len(rel)
-more = ''
-if n > SHOW_FIRST:
-    more = f'''        <p class="more-wrap"><button type="button" class="btn" id="show-all" aria-expanded="false" aria-controls="releases-list">Show all {n} releases</button></p>
-        <noscript><style>.releases .more{{display:block !important}}</style></noscript>
-        <script>(function(){{var b=document.getElementById("show-all"),l=document.getElementById("releases-list");if(!b)return;b.addEventListener("click",function(){{var c=l.classList.toggle("collapsed");b.textContent=c?"Show all {n} releases":"Show fewer";b.setAttribute("aria-expanded",String(!c));}});}})();</script>
-'''
-collapsed = ' collapsed' if more else ''
-block = f'''<!-- releases:start -->
-      <section id="releases" aria-labelledby="rel-h">
-        <h2 id="rel-h">Releases</h2>
-        <p class="lede">Pick your favorite service. Each button opens a page with every place to listen.</p>
-        <ul class="releases{collapsed}" id="releases-list">
+blocks = {
+    'latest': latest,
+    'count': f'Browse all {n} songs',
+    'tracks': f'''<ol class="tracks">
+{rows}
+          </ol>''',
+    'releases': f'''<ul class="releases" id="releases-list">
 {NL.join(cards)}
         </ul>
-{more}      </section>
-      <!-- releases:end -->'''
+        <p class="more-wrap" id="more-wrap" hidden><button type="button" class="btn" id="show-all" aria-expanded="false" aria-controls="releases-list">Show all {n} songs</button></p>''',
+}
 
 s = open('index.html', encoding='utf-8', newline='').read()
-assert '<!-- releases:start -->' in s
-s = re.sub(r'<!-- releases:start -->.*?<!-- releases:end -->', lambda m: block, s, flags=re.S)
+for name, block in blocks.items():
+    a, b = f'<!-- {name}:start -->', f'<!-- {name}:end -->'
+    assert a in s and b in s, name + ' markers are missing from index.html'
+    s = re.sub(re.escape(a) + '.*?' + re.escape(b), lambda m: a + block + b, s, flags=re.S)
 open('index.html', 'w', encoding='utf-8', newline='').write(s)
-print('index.html updated with', n, 'releases;', max(0, n - SHOW_FIRST), 'hidden until "Show all"')
+print('index.html updated with', n, 'songs,', len(tracks), 'Ledger tracks; latest is', newest['title'])
